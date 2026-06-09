@@ -2,7 +2,7 @@ import dash
 from dash import html, dcc
 import plotly.express as px
 import pandas as pd
-
+print("Thanks Neta for your code")
 # Sample data
 df = pd.DataFrame({
     "Category": ["A", "B", "C", "D"],
